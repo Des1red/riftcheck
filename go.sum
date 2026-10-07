@@ -1,3 +1,5 @@
+github.com/Des1red/goinstall v0.0.0-20261007174718-294c4b350a05 h1:i8rrHbVXaelv19+K/kfuvpCNw0V8kJXkhwrow2jVorc=
+github.com/Des1red/goinstall v0.0.0-20261007174718-294c4b350a05/go.mod h1:OJZB4fBTCFol58fG6nrivVbQda5E+OcqDEWOJ1HPCds=
 github.com/Masterminds/semver/v3 v3.5.0 h1:kQceYJfbupGfZOKZQg0kou0DgAKhzDg2NZPAwZ/2OOE=
 github.com/Masterminds/semver/v3 v3.5.0/go.mod h1:4V+yj/TJE1HU9XfppCwVMZq3I84lprf4nC11bSS5beM=
 github.com/spf13/pflag v1.0.10 h1:4EBh2KAYBwaONj6b2Ye1GiHfwjqyROoF4RwYO+vPwFk=

@@ -1,22 +1,32 @@
 package bootstrap
 
-import "fmt"
+import (
+	"fmt"
+
+	instll "github.com/Des1red/goinstall/cmd"
+)
 
 func Uninstall() error {
-	dst, err := installPath()
-	if err != nil {
+	if err :=
+		instll.SetBinaryName(
+			binName,
+		); err != nil {
+
 		return err
 	}
 
-	if !IsInstalled(dst) {
-		fmt.Println("riftcheck is not installed")
-		return nil
-	}
+	if err :=
+		instll.Uninstall(
+			false,
+			true,
+		); err != nil {
 
-	if err := removeFile(dst); err != nil {
 		return err
 	}
 
-	fmt.Println("riftcheck uninstalled")
+	fmt.Println(
+		"riftcheck uninstalled",
+	)
+
 	return nil
 }

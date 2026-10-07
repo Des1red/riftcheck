@@ -2,40 +2,33 @@ package bootstrap
 
 import (
 	"fmt"
-	"riftcheck/internal/models"
+
+	instll "github.com/Des1red/goinstall/cmd"
 )
 
+const binName = "riftcheck"
+
 func Install() error {
-	dst, err := installPath()
-	if err != nil {
+	if err :=
+		instll.SetBinaryName(
+			binName,
+		); err != nil {
+
 		return err
 	}
 
-	src, err := currentBinary()
-	if err != nil {
+	if err :=
+		instll.Install(
+			false,
+			true,
+		); err != nil {
+
 		return err
 	}
 
-	if err := ensureDir(dst); err != nil {
-		return fmt.Errorf("could not create install directory: %w", err)
-	}
-
-	if IsInstalled(dst) {
-		if src == dst {
-			fmt.Println("to update, run: git pull && go run . --install from the source directory")
-			return nil
-		}
-		return update(src, dst)
-	}
-
-	fmt.Printf("installing riftcheck %s\n", models.Version)
-
-	if err := copyBinary(src, dst); err != nil {
-		return err
-	}
-
-	fmt.Printf("installed to %s\n", dst)
-	checkPath(dst)
+	fmt.Println(
+		"riftcheck installed",
+	)
 
 	return nil
 }
